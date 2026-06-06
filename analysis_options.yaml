@@ -1,0 +1,13 @@
+# Static analysis configuration. See https://dart.dev/lints.
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
+
+linter:
+  rules:
+    # App (not a published package): doc comments on every public member are
+    # not required. Other flutter_lints rules stay enabled.
+    public_member_api_docs: false
